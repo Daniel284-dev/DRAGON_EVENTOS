@@ -1,0 +1,5 @@
+{
+  "name": "The Electric Curator",
+  "description": "A high-end digital concierge for discovering vibrant events, music, and art in London.",
+  "requestFramePermissions": ["geolocation"]
+}
